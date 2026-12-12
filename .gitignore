@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+dist_win/
+build_win/
+build_gui_win/
+*.egg
+
+# Generated portable config and backups
+config/backups/
+
+# Virtual environments
+.venv/
+.venv-build/
+venv/
+env/
+
+# Runtime files
+nsjc.log
+logs/
+
+# IDE / tooling
+.claude/
+.vscode/
+.idea/
+.DS_Store
